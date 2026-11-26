@@ -1,0 +1,240 @@
+{
+  "sar_metadata": {
+    "sar_id": "SAR_20261126_9E4FA35A",
+    "filing_date": "2026-11-26T10:53:51.989995",
+    "filing_type": "Suspicious Activity Report (initial)",
+    "filing_institution": "ABC Bank (simulated)",
+    "initial_detection_date": "2026-11-26",
+    "regulatory_deadline": "2026-12-26",
+    "deadline_basis": "31 CFR 1020.320(b)(3): 30 calendar days after initial detection of facts that may constitute a basis for filing (detection = the screening run that queued this alert)",
+    "ai_generated": true,
+    "review_status": "human_approved",
+    "checksum_sha256": "ff7e86952f5581f775fc35cd3c6509d9b530844eeee3d19ce041c053ac2d2365"
+  },
+  "subject_information": {
+    "customer_name": "Jacqueline Rodriguez",
+    "customer_id": "CUST_0111",
+    "address": "49331 Lewis Views Apt. 516, Lake Maryshire, DE 59549",
+    "occupation": "Conservation officer, historic buildings",
+    "customer_since": "2022-02-27",
+    "risk_rating": "High",
+    "accounts": [
+      "CUST_0111_ACC_1",
+      "CUST_0111_ACC_2",
+      "CUST_0111_ACC_3"
+    ]
+  },
+  "suspicious_activity": {
+    "classification": "Money_Laundering",
+    "risk_level": "High",
+    "confidence_score": 0.85,
+    "basis": "transaction IDs behind the classified pattern (Structuring: cash $9,000-$9,999.99; Money_Laundering: inflow then outflow within 3 days; Sanctions: high-risk party or place; otherwise the transactions the narrative cites)",
+    "transaction_ids": [
+      "RAPID_DEF84D17",
+      "RAPID_1EB57A34",
+      "RAPID_8500C5D8",
+      "RAPID_076C6CE8",
+      "RAPID_D2151EED"
+    ],
+    "transaction_count": 5,
+    "total_amount": 126034.76,
+    "activity_period": {
+      "start": "2025-07-29",
+      "end": "2025-07-31"
+    },
+    "key_indicators": [
+      "$76,517.25 incoming wire on 2025-07-29",
+      "$21,596.40 outgoing wires on 2025-07-30",
+      "$27,921.11 outgoing wires on 2025-07-31"
+    ],
+    "ai_reasoning": "Customer shows rapid fund movements with $76,517.25 incoming on 2025-07-29, followed by outgoing wires totaling $49,517.51 over 2025-07-30 and 2025-07-31. This activity is inconsistent with the customer's occupation and income, suggesting potential layering of funds.",
+    "narrative": "On 2025-07-29, Jacqueline Rodriguez (CUST_0111) received a suspicious incoming wire of $76,517.25 to account CUST_0111_ACC_1. This was followed by outgoing wires totaling $49,517.51 on 2025-07-30 and 2025-07-31, including $14,019.62 and $13,901.49 on 2025-07-31. The rapid movement of funds, inconsistent with her occupation as a conservation officer, suggests potential money laundering activity. Across all 3 accounts, there were 121 transactions totaling $386,834.91 from 2025-02-05 to 2025-08-01, indicating a concerning pattern of fund layering."
+  },
+  "case_summary": {
+    "note": "whole-case activity for context; not all of it is suspicious",
+    "all_accounts": {
+      "transaction_ids": [
+        "TXN_17EAA74D",
+        "TXN_2D670DDE",
+        "TXN_78433A9E",
+        "TXN_A615EA8E",
+        "TXN_00BAE7A9",
+        "TXN_B2B22E06",
+        "TXN_C4EE63A4",
+        "TXN_0CD5E765",
+        "TXN_6A9CCF9C",
+        "TXN_AB312683",
+        "TXN_3AFEF390",
+        "TXN_478527A9",
+        "TXN_48DAE9B8",
+        "TXN_4D0EB44C",
+        "TXN_6430F297",
+        "TXN_9F245EB2",
+        "TXN_78670AEC",
+        "TXN_D5A59354",
+        "TXN_24C14EF1",
+        "TXN_DE3268BF",
+        "TXN_B3EB7B09",
+        "TXN_EEF47A93",
+        "TXN_2AA9DB85",
+        "TXN_F797A81E",
+        "TXN_5E55CE34",
+        "TXN_6B56EBD6",
+        "TXN_B89695A5",
+        "TXN_51E3BAA9",
+        "TXN_EEEE184A",
+        "TXN_B6C20E40",
+        "TXN_D4A27348",
+        "TXN_D260F142",
+        "TXN_E14D3619",
+        "TXN_9C9113E4",
+        "TXN_0A524AB0",
+        "TXN_E885D669",
+        "TXN_392282AB",
+        "TXN_B55D0390",
+        "TXN_EE0ADCF2",
+        "TXN_F2CEFD4B",
+        "RAPID_DEF84D17",
+        "RAPID_076C6CE8",
+        "RAPID_1EB57A34",
+        "RAPID_D2151EED",
+        "RAPID_8500C5D8",
+        "TXN_23637DAF",
+        "TXN_321F4BFC",
+        "TXN_D08D1591",
+        "TXN_32C824DE",
+        "TXN_06554689",
+        "TXN_2B2BD79D",
+        "TXN_8F481959",
+        "TXN_0D599F69",
+        "TXN_1476C505",
+        "TXN_4249CBE9",
+        "TXN_6F59CEAC",
+        "TXN_192111D3",
+        "TXN_D567E778",
+        "TXN_456B10E7",
+        "TXN_B33B60AB",
+        "TXN_F3525308",
+        "TXN_09281F8E",
+        "TXN_2CDECB5B",
+        "TXN_006C7B46",
+        "TXN_86980833",
+        "TXN_623467D3",
+        "TXN_1DA010B9",
+        "TXN_3E89A118",
+        "TXN_03E24850",
+        "TXN_B98C7CE1",
+        "TXN_EC1677B7",
+        "TXN_D2B9718B",
+        "TXN_10FFA242",
+        "TXN_D5FB662E",
+        "TXN_31B358A9",
+        "TXN_7C435224",
+        "TXN_A4EBD0A0",
+        "TXN_2C8C0FEA",
+        "TXN_495F9578",
+        "TXN_6593BB96",
+        "TXN_56DD0ACC",
+        "TXN_0ABAD429",
+        "TXN_83CAA057",
+        "TXN_3DC98A0E",
+        "TXN_36670396",
+        "TXN_239731BF",
+        "TXN_077DFEFD",
+        "TXN_EEA959D9",
+        "TXN_1D9D1C37",
+        "TXN_8D7A25F9",
+        "TXN_4FC79A2E",
+        "TXN_64023DE5",
+        "TXN_A5534B75",
+        "TXN_5C825952",
+        "TXN_E763446E",
+        "TXN_66A25403",
+        "TXN_ABE3F757",
+        "TXN_148F0AAB",
+        "TXN_0ABEEA8D",
+        "TXN_B7B4BCDF",
+        "TXN_0FF4C2D5",
+        "TXN_FD4E4453",
+        "TXN_6E1AFCB3",
+        "TXN_037447BE",
+        "TXN_E65E0F9C",
+        "TXN_B906907D",
+        "TXN_173F13E7",
+        "TXN_4DC3A862",
+        "TXN_B07F439F",
+        "TXN_35CA2DE2",
+        "TXN_8785D405",
+        "TXN_F590C67D",
+        "TXN_4CF060D1",
+        "TXN_3B525159",
+        "TXN_612E7170",
+        "TXN_F69EB0BA",
+        "TXN_002B5FB4",
+        "TXN_42959588",
+        "TXN_AFF8BE7A",
+        "TXN_D19BF8D8",
+        "TXN_ECE7D0EA"
+      ],
+      "transaction_count": 121,
+      "total_amount": 386834.91,
+      "activity_period": {
+        "start": "2025-02-05",
+        "end": "2025-08-01"
+      }
+    },
+    "by_account": {
+      "CUST_0111_ACC_1": {
+        "transaction_count": 45,
+        "total_amount": 217825.65,
+        "activity_period": {
+          "start": "2025-02-05",
+          "end": "2025-08-01"
+        }
+      },
+      "CUST_0111_ACC_2": {
+        "transaction_count": 41,
+        "total_amount": 94761.94,
+        "activity_period": {
+          "start": "2025-02-07",
+          "end": "2025-07-28"
+        }
+      },
+      "CUST_0111_ACC_3": {
+        "transaction_count": 35,
+        "total_amount": 74247.32,
+        "activity_period": {
+          "start": "2025-02-10",
+          "end": "2025-07-31"
+        }
+      }
+    }
+  },
+  "regulatory_compliance": {
+    "citations": [
+      "31 CFR 1020.320 (BSA SAR filing)",
+      "18 USC 1956 (laundering of monetary instruments)"
+    ],
+    "narrative_word_count": 72,
+    "narrative_within_limit": true,
+    "completeness_check": true,
+    "narrative_reasoning": "The narrative was constructed by detailing the subject's name and customer ID, the suspicious transactions with specific amounts and dates, and the rationale for suspicion based on rapid fund movements. Regulatory citations were included to support the classification.",
+    "fact_check": {
+      "passed": true,
+      "method": "amounts, dates, counts, citations, history claims and account scope checked against the case records"
+    }
+  },
+  "audit_trail": {
+    "case_id": "c5972f75-92ad-4e8f-b9a8-f1a6bd65becd",
+    "processing_date": "2026-11-26T10:53:51.989995",
+    "ai_agents_used": [
+      "RiskAnalyst",
+      "ComplianceOfficer"
+    ],
+    "model": "gpt-4o-mini",
+    "human_reviewer": "human_compliance_officer",
+    "human_decision": "PROCEED",
+    "human_grounds": "Incoming wire of $76,517.25 followed by $49,517.51 in outgoing wires within two days, rapid in-and-out movement for a high-risk customer.",
+    "audit_log_file": "../outputs/audit_logs/sar_workflow_20261126_104918.jsonl"
+  }
+}

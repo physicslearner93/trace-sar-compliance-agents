@@ -1,0 +1,163 @@
+{
+  "sar_metadata": {
+    "sar_id": "SAR_20261126_8E226A2C",
+    "filing_date": "2026-11-26T10:50:33.012236",
+    "filing_type": "Suspicious Activity Report (initial)",
+    "filing_institution": "ABC Bank (simulated)",
+    "initial_detection_date": "2026-11-26",
+    "regulatory_deadline": "2026-12-26",
+    "deadline_basis": "31 CFR 1020.320(b)(3): 30 calendar days after initial detection of facts that may constitute a basis for filing (detection = the screening run that queued this alert)",
+    "ai_generated": true,
+    "review_status": "human_approved",
+    "checksum_sha256": "88994d8b69fdde4b0aed42c4f68abe64e2b66d44660f49bbbdd36ae3770d8e46"
+  },
+  "subject_information": {
+    "customer_name": "Tanya Johnston",
+    "customer_id": "CUST_0018",
+    "address": "93149 Laura Port, West Amandastad, CA 66818",
+    "occupation": "Therapist, drama",
+    "customer_since": "2019-10-08",
+    "risk_rating": "High",
+    "accounts": [
+      "CUST_0018_ACC_1",
+      "CUST_0018_ACC_2"
+    ]
+  },
+  "suspicious_activity": {
+    "classification": "Structuring",
+    "risk_level": "High",
+    "confidence_score": 0.9,
+    "basis": "transaction IDs behind the classified pattern (Structuring: cash $9,000-$9,999.99; Money_Laundering: inflow then outflow within 3 days; Sanctions: high-risk party or place; otherwise the transactions the narrative cites)",
+    "transaction_ids": [
+      "STRUCT_90A1DB11",
+      "STRUCT_5B9F1B67",
+      "STRUCT_31B07C13",
+      "STRUCT_187631B6"
+    ],
+    "transaction_count": 4,
+    "total_amount": 37536.45,
+    "activity_period": {
+      "start": "2025-07-22",
+      "end": "2025-07-25"
+    },
+    "key_indicators": [
+      "4 cash deposits just below $10,000",
+      "totaling $37,536.45",
+      "dates: 2025-07-22 to 2025-07-25"
+    ],
+    "ai_reasoning": "The customer made 4 cash deposits just below the $10,000 CTR threshold, totaling $37,536.45 from 2025-07-22 to 2025-07-25. This pattern suggests an attempt to evade reporting requirements. The customer has a high internal risk rating and a business checking account, which adds to the suspicion.",
+    "narrative": "Tanya Johnston (CUST_0018) conducted four cash deposits totaling $37,536.45 into account CUST_0018_ACC_2 from July 22 to July 25, 2025, at Branch_Westside_Plaza, Branch_Downtown_Main, and Branch_Eastside_Center. Each deposit was just below the $10,000 currency transaction reporting threshold, indicating a potential attempt to evade reporting requirements. The customer has a high internal risk rating and a business checking account, which heightens the suspicion of structuring. This activity is reported under 31 CFR 1020.320 and 31 USC 5324."
+  },
+  "case_summary": {
+    "note": "whole-case activity for context; not all of it is suspicious",
+    "all_accounts": {
+      "transaction_ids": [
+        "TXN_D530D040",
+        "TXN_992AFDA2",
+        "TXN_CBAC704F",
+        "TXN_A95A5E2F",
+        "TXN_36CD1526",
+        "TXN_B7FE4148",
+        "TXN_B852FF9D",
+        "TXN_B6539092",
+        "TXN_7E05EB80",
+        "TXN_8B664A89",
+        "TXN_CD562B2B",
+        "TXN_F7581095",
+        "TXN_3F534112",
+        "TXN_6EB5297B",
+        "TXN_D7B488C3",
+        "TXN_18A52D7B",
+        "TXN_8358FEAB",
+        "TXN_FB856FFD",
+        "TXN_17C98063",
+        "TXN_954CE0CE",
+        "TXN_CBB80271",
+        "TXN_D0362480",
+        "TXN_60B5D880",
+        "TXN_0E70108B",
+        "TXN_A33F7D4C",
+        "TXN_D733E95D",
+        "TXN_0403E913",
+        "TXN_850C249B",
+        "TXN_2D45403D",
+        "TXN_8EECF38D",
+        "TXN_67FD7367",
+        "TXN_97C30487",
+        "TXN_30DF7FCC",
+        "TXN_9A830CC2",
+        "TXN_2C70920D",
+        "TXN_BB25458A",
+        "TXN_3C11CD82",
+        "TXN_92AE5B01",
+        "TXN_D48FEAC4",
+        "TXN_39FFFCF3",
+        "TXN_8C9CD067",
+        "TXN_8D24CBAC",
+        "TXN_39B6924D",
+        "TXN_CE705B0B",
+        "TXN_0CF9E730",
+        "TXN_51D448BF",
+        "TXN_7477DA14",
+        "TXN_D23DD0B2",
+        "TXN_E83B99A5",
+        "TXN_4879EA65",
+        "STRUCT_90A1DB11",
+        "STRUCT_5B9F1B67",
+        "STRUCT_31B07C13",
+        "STRUCT_187631B6"
+      ],
+      "transaction_count": 54,
+      "total_amount": 150758.53,
+      "activity_period": {
+        "start": "2025-02-08",
+        "end": "2025-07-27"
+      }
+    },
+    "by_account": {
+      "CUST_0018_ACC_1": {
+        "transaction_count": 50,
+        "total_amount": 113222.08,
+        "activity_period": {
+          "start": "2025-02-08",
+          "end": "2025-07-27"
+        }
+      },
+      "CUST_0018_ACC_2": {
+        "transaction_count": 4,
+        "total_amount": 37536.45,
+        "activity_period": {
+          "start": "2025-07-22",
+          "end": "2025-07-25"
+        }
+      }
+    }
+  },
+  "regulatory_compliance": {
+    "citations": [
+      "31 CFR 1020.320 (SAR filing rule)",
+      "31 USC 5324 (structuring transactions to evade reporting)"
+    ],
+    "narrative_word_count": 74,
+    "narrative_within_limit": true,
+    "completeness_check": true,
+    "narrative_reasoning": "The narrative includes all required elements: subject information, transaction details, dates, locations, and the rationale for suspicion based on observed patterns. It adheres to the word limit and regulatory terminology.",
+    "fact_check": {
+      "passed": true,
+      "method": "amounts, dates, counts, citations, history claims and account scope checked against the case records"
+    }
+  },
+  "audit_trail": {
+    "case_id": "164712c7-9ae7-417d-8160-52c9b7d1b196",
+    "processing_date": "2026-11-26T10:50:33.012236",
+    "ai_agents_used": [
+      "RiskAnalyst",
+      "ComplianceOfficer"
+    ],
+    "model": "gpt-4o-mini",
+    "human_reviewer": "human_compliance_officer",
+    "human_decision": "PROCEED",
+    "human_grounds": "Four cash deposits just under $10,000 in four days, total $37,536.45, which looks like structuring to avoid the reporting threshold.",
+    "audit_log_file": "../outputs/audit_logs/sar_workflow_20261126_104918.jsonl"
+  }
+}

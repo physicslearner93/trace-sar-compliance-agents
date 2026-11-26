@@ -1,0 +1,143 @@
+{
+  "sar_metadata": {
+    "sar_id": "SAR_20261126_F4ADFCAC",
+    "filing_date": "2026-11-26T10:52:37.784089",
+    "filing_type": "Suspicious Activity Report (initial)",
+    "filing_institution": "ABC Bank (simulated)",
+    "initial_detection_date": "2026-11-26",
+    "regulatory_deadline": "2026-12-26",
+    "deadline_basis": "31 CFR 1020.320(b)(3): 30 calendar days after initial detection of facts that may constitute a basis for filing (detection = the screening run that queued this alert)",
+    "ai_generated": true,
+    "review_status": "human_approved",
+    "checksum_sha256": "a0b3922e54fbea89bad2857bc1f2450ad594db21e60f4153ac5f43bebcc1d287"
+  },
+  "subject_information": {
+    "customer_name": "Brandon Reyes",
+    "customer_id": "CUST_0090",
+    "address": "5787 Durham Parkway, Paulburgh, AK 42296",
+    "occupation": "Banker",
+    "customer_since": "2017-12-25",
+    "risk_rating": "Medium",
+    "accounts": [
+      "CUST_0090_ACC_1"
+    ]
+  },
+  "suspicious_activity": {
+    "classification": "Structuring",
+    "risk_level": "High",
+    "confidence_score": 0.9,
+    "basis": "transaction IDs behind the classified pattern (Structuring: cash $9,000-$9,999.99; Money_Laundering: inflow then outflow within 3 days; Sanctions: high-risk party or place; otherwise the transactions the narrative cites)",
+    "transaction_ids": [
+      "STRUCT_397291A2",
+      "STRUCT_F0F6BEA1",
+      "STRUCT_7E5A9A02",
+      "STRUCT_211119CB"
+    ],
+    "transaction_count": 4,
+    "total_amount": 38107.63,
+    "activity_period": {
+      "start": "2025-07-19",
+      "end": "2025-07-22"
+    },
+    "key_indicators": [
+      "4 cash deposits just below $10,000",
+      "totaling $38,107.63",
+      "deposits made over consecutive days"
+    ],
+    "ai_reasoning": "Customer Brandon Reyes made 4 cash deposits just below the $10,000 CTR threshold, totaling $38,107.63 from 2025-07-19 to 2025-07-22. The amounts were $9,904.62, $9,220.11, $9,203.33, and $9,779.57, indicating potential structuring to evade reporting requirements. No legitimate explanation aligns with this pattern.",
+    "narrative": "Brandon Reyes (CUST_0090) conducted four cash deposits into account CUST_0090_ACC_1 totaling $38,107.63 from 2025-07-19 to 2025-07-22. The deposits were $9,904.62, $9,220.11, $9,203.33, and $9,779.57, all made at different branches, just below the $10,000 currency transaction reporting threshold. This pattern suggests potential structuring to evade reporting requirements. No legitimate explanation aligns with this activity, raising concerns of suspicious activity under the Bank Secrecy Act."
+  },
+  "case_summary": {
+    "note": "whole-case activity for context; not all of it is suspicious",
+    "all_accounts": {
+      "transaction_ids": [
+        "TXN_80FA5A73",
+        "TXN_F1D0CF39",
+        "TXN_6200AD50",
+        "TXN_A57F6052",
+        "TXN_0B81F67C",
+        "TXN_46DC820D",
+        "TXN_14C4A288",
+        "TXN_4A40BA57",
+        "TXN_56D13C97",
+        "TXN_D852FAB9",
+        "TXN_3FF1AB55",
+        "TXN_1651F07F",
+        "TXN_42A61355",
+        "TXN_49BC509F",
+        "TXN_BED86431",
+        "TXN_A8E5ED08",
+        "TXN_30E8923C",
+        "TXN_124E58AC",
+        "TXN_06A26E42",
+        "TXN_AFD50FD0",
+        "TXN_D6513F4D",
+        "TXN_B208BF8A",
+        "TXN_F246B0A4",
+        "TXN_0572C0C0",
+        "TXN_A31607A4",
+        "TXN_71546D3E",
+        "TXN_4FBBA65F",
+        "TXN_6C8E0C52",
+        "TXN_6F2517E2",
+        "TXN_9A5617EF",
+        "TXN_5BB77CC8",
+        "TXN_659652A9",
+        "TXN_529E4C5F",
+        "TXN_483C4665",
+        "TXN_196FD82B",
+        "TXN_9C374EF1",
+        "TXN_4C6E2FD5",
+        "TXN_1A0FDDD8",
+        "TXN_0EA5237F",
+        "STRUCT_397291A2",
+        "STRUCT_F0F6BEA1",
+        "STRUCT_7E5A9A02",
+        "STRUCT_211119CB"
+      ],
+      "transaction_count": 43,
+      "total_amount": 153932.03,
+      "activity_period": {
+        "start": "2025-02-04",
+        "end": "2025-07-31"
+      }
+    },
+    "by_account": {
+      "CUST_0090_ACC_1": {
+        "transaction_count": 43,
+        "total_amount": 153932.03,
+        "activity_period": {
+          "start": "2025-02-04",
+          "end": "2025-07-31"
+        }
+      }
+    }
+  },
+  "regulatory_compliance": {
+    "citations": [
+      "31 CFR 1020.320 (SAR filing rule)",
+      "31 USC 5324 (structuring transactions to evade reporting)"
+    ],
+    "narrative_word_count": 63,
+    "narrative_within_limit": true,
+    "completeness_check": true,
+    "narrative_reasoning": "The narrative includes the subject's name, customer ID, account details, transaction amounts, dates, and the suspicious pattern of structuring. It adheres to the word limit and regulatory requirements.",
+    "fact_check": {
+      "passed": true,
+      "method": "amounts, dates, counts, citations, history claims and account scope checked against the case records"
+    }
+  },
+  "audit_trail": {
+    "case_id": "b98a8ce3-6131-4a39-9389-e68e41c18891",
+    "processing_date": "2026-11-26T10:52:37.784089",
+    "ai_agents_used": [
+      "RiskAnalyst",
+      "ComplianceOfficer"
+    ],
+    "model": "gpt-4o-mini",
+    "human_reviewer": "human_compliance_officer",
+    "human_decision": "PROCEED",
+    "human_grounds": "Four cash deposits just under $10,000 on consecutive days at three branches, total $38,107.63, consistent with structuring.",
+    "audit_log_file": "../outputs/audit_logs/sar_workflow_20261126_104918.jsonl"
+  }
+}

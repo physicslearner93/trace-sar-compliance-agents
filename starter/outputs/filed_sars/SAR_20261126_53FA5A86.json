@@ -1,0 +1,215 @@
+{
+  "sar_metadata": {
+    "sar_id": "SAR_20261126_53FA5A86",
+    "filing_date": "2026-11-26T10:52:01.249904",
+    "filing_type": "Suspicious Activity Report (initial)",
+    "filing_institution": "ABC Bank (simulated)",
+    "initial_detection_date": "2026-11-26",
+    "regulatory_deadline": "2026-12-26",
+    "deadline_basis": "31 CFR 1020.320(b)(3): 30 calendar days after initial detection of facts that may constitute a basis for filing (detection = the screening run that queued this alert)",
+    "ai_generated": true,
+    "review_status": "human_approved",
+    "checksum_sha256": "e7186ad8ecdec590b5447cf1aabaa755ff96cf0480dc405227ec93efdac186cb"
+  },
+  "subject_information": {
+    "customer_name": "Tracy Lewis",
+    "customer_id": "CUST_0053",
+    "address": "8016 Nicole Stream Suite 650, Williamsside, ID 48017",
+    "occupation": "Nurse, mental health",
+    "customer_since": "2024-05-11",
+    "risk_rating": "Medium",
+    "accounts": [
+      "CUST_0053_ACC_1",
+      "CUST_0053_ACC_2",
+      "CUST_0053_ACC_3"
+    ]
+  },
+  "suspicious_activity": {
+    "classification": "Structuring",
+    "risk_level": "High",
+    "confidence_score": 0.9,
+    "basis": "transaction IDs behind the classified pattern (Structuring: cash $9,000-$9,999.99; Money_Laundering: inflow then outflow within 3 days; Sanctions: high-risk party or place; otherwise the transactions the narrative cites)",
+    "transaction_ids": [
+      "STRUCT_41B3413C",
+      "STRUCT_973FE172",
+      "STRUCT_8A0DA70A",
+      "STRUCT_62D8F11B",
+      "STRUCT_0D6F062B",
+      "STRUCT_A0A2C46C",
+      "STRUCT_95419F9D"
+    ],
+    "transaction_count": 7,
+    "total_amount": 67569.06,
+    "activity_period": {
+      "start": "2025-07-25",
+      "end": "2025-07-31"
+    },
+    "key_indicators": [
+      "7 cash deposits just below $10,000",
+      "$9,915.61 on 2025-07-29",
+      "$9,864.52 on 2025-07-30"
+    ],
+    "ai_reasoning": "Customer Tracy Lewis has made 7 cash deposits just below the $10,000 CTR threshold, totaling $67,569.06 from 2025-07-25 to 2025-07-31. The amounts are $9,238.15, $9,445.01, $9,602.08, $9,716.77, $9,915.61, $9,864.52, and $9,786.92. This pattern suggests an attempt to evade reporting requirements.",
+    "narrative": "Tracy Lewis (CUST_0053) engaged in suspicious activity involving 7 cash deposits just below the $10,000 currency transaction reporting threshold, totaling $67,569.06 from 2025-07-25 to 2025-07-31. The deposits were made at various branches, including Branch_University_District and Branch_Southpark_Ave, with individual amounts of $9,238.15, $9,445.01, $9,602.08, $9,716.77, $9,915.61, $9,864.52, and $9,786.92. This pattern suggests an attempt to evade reporting requirements under the Bank Secrecy Act. The total activity across all 3 accounts from 2025-02-06 to 2025-07-31 amounted to $274,025.18."
+  },
+  "case_summary": {
+    "note": "whole-case activity for context; not all of it is suspicious",
+    "all_accounts": {
+      "transaction_ids": [
+        "TXN_7EA3E7DB",
+        "TXN_264FB87E",
+        "TXN_EB517259",
+        "TXN_518357E6",
+        "TXN_FA2FBB4C",
+        "TXN_4F30A0D1",
+        "TXN_9A8B6AD1",
+        "TXN_EA40A887",
+        "TXN_22E02316",
+        "TXN_BA7A7A74",
+        "TXN_61E2A078",
+        "TXN_EAA96F3D",
+        "TXN_6E9B4F45",
+        "TXN_7B93AB25",
+        "TXN_8C61A0BA",
+        "TXN_38B79888",
+        "TXN_97026D20",
+        "TXN_0FF5EB91",
+        "TXN_48B955F2",
+        "TXN_B76C09D8",
+        "TXN_CAEAA07F",
+        "TXN_66D34900",
+        "TXN_02FEE486",
+        "TXN_32BE930D",
+        "TXN_806ED78D",
+        "TXN_95B8CA4D",
+        "TXN_3735E0B1",
+        "TXN_A23FC926",
+        "TXN_BFD53EE7",
+        "TXN_B070031E",
+        "TXN_1099D6D2",
+        "TXN_AEC22A75",
+        "TXN_5CBFE866",
+        "TXN_B375C838",
+        "TXN_5A9AD056",
+        "TXN_FB762A77",
+        "TXN_92EB1B20",
+        "TXN_397DC3D7",
+        "TXN_37B5FE5C",
+        "TXN_F8860CDA",
+        "TXN_4014A605",
+        "TXN_CC1C03DD",
+        "TXN_707ED50B",
+        "TXN_850F3014",
+        "TXN_4E25CF8B",
+        "TXN_055D8B64",
+        "TXN_9EAE5461",
+        "TXN_5943818D",
+        "TXN_71B20104",
+        "TXN_36E6DFD6",
+        "TXN_D79A857C",
+        "TXN_987D3FDE",
+        "TXN_9DEFCA56",
+        "TXN_A5D5932C",
+        "TXN_5BC0E628",
+        "TXN_230DE320",
+        "TXN_A738586D",
+        "TXN_1687EDB1",
+        "TXN_CC98998A",
+        "TXN_8649AA78",
+        "TXN_19AA50D6",
+        "TXN_2ABDF5AB",
+        "TXN_3E01CDBD",
+        "TXN_2FF55DA3",
+        "TXN_E8E74803",
+        "TXN_52F8762E",
+        "TXN_90F72FA8",
+        "TXN_4F02D09A",
+        "TXN_5476D2B3",
+        "TXN_F939BE50",
+        "TXN_92C1E144",
+        "TXN_0FB2AC3F",
+        "TXN_9B4559C1",
+        "TXN_5B99F04C",
+        "TXN_0C4AD2B6",
+        "TXN_16B9FC7B",
+        "TXN_50E840FA",
+        "TXN_F5BE7223",
+        "TXN_FA38DFFA",
+        "TXN_DF4E0D23",
+        "TXN_49FF8D3E",
+        "TXN_FBB71092",
+        "TXN_D0509C8D",
+        "TXN_0A8B9E18",
+        "TXN_8D82AE0E",
+        "TXN_4F072E79",
+        "TXN_C6BBE5F9",
+        "STRUCT_41B3413C",
+        "STRUCT_973FE172",
+        "STRUCT_8A0DA70A",
+        "STRUCT_62D8F11B",
+        "STRUCT_0D6F062B",
+        "STRUCT_A0A2C46C",
+        "STRUCT_95419F9D"
+      ],
+      "transaction_count": 94,
+      "total_amount": 274025.18,
+      "activity_period": {
+        "start": "2025-02-06",
+        "end": "2025-07-31"
+      }
+    },
+    "by_account": {
+      "CUST_0053_ACC_1": {
+        "transaction_count": 29,
+        "total_amount": 69459.23,
+        "activity_period": {
+          "start": "2025-02-21",
+          "end": "2025-07-24"
+        }
+      },
+      "CUST_0053_ACC_2": {
+        "transaction_count": 17,
+        "total_amount": 40043.64,
+        "activity_period": {
+          "start": "2025-02-06",
+          "end": "2025-07-28"
+        }
+      },
+      "CUST_0053_ACC_3": {
+        "transaction_count": 48,
+        "total_amount": 164522.31,
+        "activity_period": {
+          "start": "2025-02-09",
+          "end": "2025-07-31"
+        }
+      }
+    }
+  },
+  "regulatory_compliance": {
+    "citations": [
+      "31 CFR 1020.320 (SAR filing rule)",
+      "31 USC 5324 (structuring transactions to evade reporting)"
+    ],
+    "narrative_word_count": 76,
+    "narrative_within_limit": true,
+    "completeness_check": true,
+    "narrative_reasoning": "The narrative was constructed by detailing the subject's suspicious cash deposits, including specific amounts, dates, and locations, while adhering to the regulatory requirements and maintaining objectivity. It highlights the structuring pattern identified by the Risk Analyst.",
+    "fact_check": {
+      "passed": true,
+      "method": "amounts, dates, counts, citations, history claims and account scope checked against the case records"
+    }
+  },
+  "audit_trail": {
+    "case_id": "aba676b3-ab2e-420b-9727-43f12f439a7e",
+    "processing_date": "2026-11-26T10:52:01.249904",
+    "ai_agents_used": [
+      "RiskAnalyst",
+      "ComplianceOfficer"
+    ],
+    "model": "gpt-4o-mini",
+    "human_reviewer": "human_compliance_officer",
+    "human_decision": "PROCEED",
+    "human_grounds": "Seven cash deposits just under $10,000 in one week, total $67,569.06, a clear structuring pattern.",
+    "audit_log_file": "../outputs/audit_logs/sar_workflow_20261126_104918.jsonl"
+  }
+}
